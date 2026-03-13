@@ -1,0 +1,11 @@
+# Binaries
+mem0
+mem0.exe
+mem0.test
+
+# SQLite
+*.db
+*.db-journal
+
+# OS files
+.DS_Store
